@@ -68,6 +68,7 @@ export const canManageUser = (manager, target) => {
 
   const managedDepartments = getManagedDepartments(manager);
   const targetDepartments = Array.isArray(target?.departments)
+    && target.departments.length > 0
     ? target.departments.filter(Boolean)
     : target?.department
       ? [target.department]

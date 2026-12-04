@@ -180,12 +180,16 @@ service cloud.firestore {
         || targetUserId == request.auth.uid
         || (
           isDeptHead() && (
-            (targetData.get('departments', null) is list
-              && targetData.get('departments', []).hasAny(myManagedDepartments()))
-            || (
-              !(targetData.get('departments', null) is list)
-              && targetData.get('department', null) != null
-              && myManagedDepartments().hasAny([targetData.get('department', null)])
+            (
+              (
+                targetData.get('departments', null) is list
+                && targetData.get('departments', []).size() > 0
+              )
+              ? targetData.get('departments', []).hasAny(myManagedDepartments())
+              : (
+                targetData.get('department', null) != null
+                && myManagedDepartments().hasAny([targetData.get('department', null)])
+              )
             )
           )
         )

@@ -94,7 +94,7 @@ exports.getDepartmentUsers = onCall(
     cors: [
       'http://localhost:5173',
       'http://127.0.0.1:5173',
-      'https://tmv.fotmv.online',
+      'https://mihirudahanayake.github.io',
     ],
   },
   async (request) => {
@@ -170,7 +170,7 @@ exports.getAdminNotificationUsersHttp = onRequest(
     cors: [
       'http://localhost:5173',
       'http://127.0.0.1:5173',
-      'https://tmv.fotmv.online',
+      'https://mihirudahanayake.github.io',
     ],
   },
   async (request, response) => {
@@ -259,7 +259,7 @@ exports.getDepartmentUserCount = onCall(
     cors: [
       'http://localhost:5173',
       'http://127.0.0.1:5173',
-      'https://tmv.fotmv.online',
+      'https://mihirudahanayake.github.io',
     ],
   },
   async (request) => {
@@ -386,7 +386,7 @@ exports.getUserHomeData = onCall(
     cors: [
       'http://localhost:5173',
       'http://127.0.0.1:5173',
-      'https://tmv.fotmv.online',
+      'https://mihirudahanayake.github.io',
     ],
   },
   async (request) => {
@@ -443,7 +443,7 @@ exports.updateUserWorkAction = onCall(
     cors: [
       'http://localhost:5173',
       'http://127.0.0.1:5173',
-      'https://tmv.fotmv.online',
+      'https://mihirudahanayake.github.io',
     ],
   },
   async (request) => {
@@ -543,7 +543,7 @@ exports.getUserTaskHistory = onCall(
     cors: [
       'http://localhost:5173',
       'http://127.0.0.1:5173',
-      'https://tmv.fotmv.online',
+      'https://mihirudahanayake.github.io',
     ],
   },
   async (request) => {
@@ -586,7 +586,7 @@ exports.getUserItemUsageHttp = onRequest(
     cors: [
       'http://localhost:5173',
       'http://127.0.0.1:5173',
-      'https://tmv.fotmv.online',
+      'https://mihirudahanayake.github.io',
     ],
   },
   async (request, response) => {
@@ -649,7 +649,7 @@ exports.deleteUserAccount = onCall(
     cors: [
       'http://localhost:5173',
       'http://127.0.0.1:5173',
-      'https://tmv.fotmv.online',
+      'https://mihirudahanayake.github.io',
     ],
   },
   async (request) => {
