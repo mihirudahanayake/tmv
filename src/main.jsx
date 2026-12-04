@@ -21,7 +21,9 @@ function AppWithFCM() {
   useEffect(() => {
     const init = async () => {
       if (!('serviceWorker' in navigator) || !('Notification' in window)) return;
-      const reg = await navigator.serviceWorker.register('/firebase-messaging-sw.js');
+      const reg = await navigator.serviceWorker.register(
+        `${import.meta.env.BASE_URL}firebase-messaging-sw.js`
+      );
       const permission = await Notification.requestPermission();
       if (permission !== 'granted') return;
       const token = await getToken(messaging, {

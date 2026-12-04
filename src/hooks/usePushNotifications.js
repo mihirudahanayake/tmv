@@ -21,7 +21,9 @@ export async function initPushForUser(userId) {
   }
 
   if ('serviceWorker' in navigator) {
-    await navigator.serviceWorker.register('/firebase-messaging-sw.js');
+    await navigator.serviceWorker.register(
+      `${import.meta.env.BASE_URL}firebase-messaging-sw.js`
+    );
   }
 
   const token = await getToken(messaging, { vapidKey: VAPID_KEY });
